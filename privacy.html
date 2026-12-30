@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy: Network Diagnostics Station</title>
+<meta name="description" content="What Network Diagnostics Station sends, to whom, and what stays on your device.">
+<link rel="canonical" href="https://duckyluck123.github.io/network-diagnostics-station/privacy.html">
+<meta name="theme-color" content="#0b1220">
+<style>
+:root{color-scheme:dark;--back:#0b1220;--card:#121c2e;--ink:#eef3fa;--muted:#9fb0c7;--line:#2a3b55;--accent:#6ea8fe}
+*{box-sizing:border-box}
+body{margin:0;background:var(--back);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:680px;margin:0 auto;padding:40px 20px 56px}
+h1{font-size:32px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2{font-size:20px;margin:32px 0 8px}
+p,ul,dl{margin:0 0 14px}
+ul{padding-left:22px}
+dt{font-weight:650;margin-top:18px}
+dd{margin:4px 0 0}
+a{color:var(--accent)}
+.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+.card p:last-child{margin:0}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<h1>Network Diagnostics Station privacy policy</h1>
+<p class="muted">Last updated: December 30, 2026</p>
+<div class="card"><p><strong>The app does not report to us what you do in it.</strong> There is no account, no advertising and no tracking. Checks run from your own device, and the app has no server of its own.</p></div>
+
+<h2>What leaves your device, and who gets it</h2>
+<p>A network test has to contact something. This happens only when you start a check, and only to give you its result:</p>
+<ul>
+<li><strong>The address you test</strong> sees a normal connection from your network. A site on the internet sees your public IP address, or that of your VPN. A device on your own network sees your local one.</li>
+<li><strong>Websites:</strong> HTTP Check sends the whole address you enter, including anything after a question mark. SSL Website Check and Full Checkup send only the name and ask for the front page. If a site sends the check on to another address, the app follows up to five of these redirects, which can lead to other companies. An address that starts with http:// is not encrypted.</li>
+<li><strong>The routers on the way</strong> pass every check along. Traceroute asks each of them to answer.</li>
+<li><strong>Your DNS service</strong>, usually your router, internet provider or VPN, is asked to look up names.</li>
+<li><strong>Network Health</strong> asks your router, your DNS service and Cloudflare for an answer when you tap <strong>Check now</strong>. If Cloudflare does not answer, it asks Google too. It sends them nothing you entered.</li>
+<li><strong>Cloudflare and Google public DNS</strong> receive the name you enter in DNS Observatory and Full Checkup. Cloudflare also receives it in Email DNS Security, with the DKIM selector if you enter one. Both see your public IP address. To find an answer, any DNS service can pass the name on to the servers in charge of it.</li>
+</ul>
+<p>Website checks and requests to Cloudflare and Google say that they come from this app. Please do not enter private names, passwords or private links.</p>
+
+<h2>What Cloudflare and Google do with it</h2>
+<p>Both are independent of us, and their own policies apply. On December 30, 2026, those policies said:</p>
+<ul>
+<li><strong>Google</strong> uses the records for security, to improve the service and for statistics, not for advertising. Records with your IP address are deleted within 48 hours, or later when Google is dealing with a security or abuse problem. Google keeps a sample without IP addresses, with no time limit given. It includes the name you looked up and the city or region your connection seems to come from. <a href="https://developers.google.com/speed/public-dns/privacy">Google's policy</a></li>
+<li><strong>Cloudflare</strong> uses the records to run its service and for research. It does not sell them or use them for advertising. It shortens your IP address and deletes the records within 25 hours, apart from limited samples and totals. It lets APNIC, a nonprofit internet registry, study looked-up names without your IP address. <a href="https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/">Cloudflare's policy</a></li>
+</ul>
+<p>Your DNS service and the sites you test decide for themselves what they keep.</p>
+
+<h2>If you test a website that we run</h2>
+<p>The developer of this app also runs websites. If you test one of them, or a redirect leads there, its web server records the time, your IP address, the page and the app, as it does for every visitor. We use this only to run and protect the site. These log files are normally deleted after about 11 days. Security tools, backups and the companies that help to run the site may keep some records longer.</p>
+
+<h2>Scanning your own network</h2>
+<p>Network Scan contacts devices on the network you are connected to, only after you confirm. It reads what they share, such as names, models and open ports, and tells the ones with a web page that the request comes from a network diagnostics app. To find names, it also asks your router and your DNS service about the local address of each device it finds, such as 192.168.1.20. Your DNS service may be outside your network. The list of devices is shown to you and is not sent to us.</p>
+
+<h2>What stays on your device</h2>
+<p>The app saves the last eight addresses you tested so you can choose them again. Anything after a question mark or # is left out, but the rest of a web address is saved. Tap <strong>Clear</strong> beside them, or delete the app, to remove them. A backup made earlier keeps its copy until you delete the backup.</p>
+<p>It also keeps, only on your device:</p>
+<ul>
+<li><strong>Saved devices:</strong> the addresses, names and descriptions you enter. Delete them one by one.</li>
+<li><strong>History:</strong> up to your last 100 results, which can include IP addresses, device names, open ports and domains. In web addresses, anything after a question mark or # is left out. The oldest results are removed first. You can delete single results, choose <strong>Clear</strong> to delete all, or turn <strong>Keep history</strong> off.</li>
+</ul>
+<p>If one of these files is damaged, the app puts the damaged copy aside on your device. Clearing history removes its copy. Deleting your last saved device removes the other.</p>
+<p>Deleting the app removes everything. If you back up your device, the backup includes all of the above. Explanations and advice are worked out on your device.</p>
+<h2>PDF reports and sharing</h2>
+<p>PDF reports are made on your device and are not sent to us. They can show IP addresses, device names, open ports and domains, and the app warns you before you share one. When you copy, share, print or save a result, it goes where you send it, and the app cannot delete it from there.</p>
+
+<h2>What the app never asks for</h2>
+<p>Your name, email, location, contacts, photos, camera or microphone. Services that see your IP address can estimate roughly where you are.</p>
+
+<h2>Your choices</h2>
+<ul>
+<li>Nothing is sent until you start a check, and <strong>Stop</strong> ends it.</li>
+<li>To send nothing to Cloudflare or Google public DNS from this app, do not use Network Health, DNS Observatory, Email DNS Security or Full Checkup.</li>
+<li>To stop the app from reaching devices on your network, open Settings, then Privacy &amp; Security, then Local Network, and turn off Diagnostics.</li>
+<li>To ask us to delete something we hold about you, contact us as described below. We may keep what we need to deal with abuse.</li>
+<li>We cannot delete what others keep. Please ask them directly.</li>
+</ul>
+
+<h2>Apple</h2>
+<p>You get the app from Apple's App Store, which has its own privacy policy. Apple handles your payment. We never see your payment details, name or Apple Account, only sales totals. If you choose to share app data with developers in your device's settings, Apple may send us crash and usage reports that do not identify you.</p>
+
+<h2>If you contact us</h2>
+<p>If you write to us, we use your message only to reply and to fix the problem you describe, and keep them only as long as that needs. You can ask us to delete them. Results can contain addresses and device names, so remove anything private before you send them.</p>
+
+<h2>This website</h2>
+<p>This page is hosted by GitHub, which can record visits. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a> applies to them. We add no analytics or cookies.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children and never asks for personal details. The records described above are made in the same way for everyone.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will appear on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Open a request on our <a href="https://github.com/duckyluck123/network-diagnostics-station/issues">support page at GitHub</a>. Everyone can read requests there, so do not include IP addresses, names or results. For a private matter, say only that you need private contact, and we will arrange it with you.</p>
+<footer><a href="support.html">Help and support</a></footer>
+</main>
+</body>
+</html>
